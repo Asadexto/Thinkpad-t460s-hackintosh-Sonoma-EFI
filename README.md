@@ -1,0 +1,1 @@
+# Thinkpad-t460s-hackintosh-Sonoma-EFI
